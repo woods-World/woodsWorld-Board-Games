@@ -875,7 +875,7 @@ boardGames = [
 	},
 	{
 		"name": "Kalypso",
-		"version": "",
+		"version": "Deluxe Edition",
 		"url": "https://boardgamegeek.com/boardgame/446453/kalypso",
 		"category": "Board Game",
 		"gameplayType": "Competitive/Cooperative",
@@ -890,10 +890,10 @@ boardGames = [
 		"maxTime": 60,
 		"complexity": 2.5,
 		"lastPlayed": noDataStr,
-		"storageLocation": noDataStr,
+		"storageLocation": "Home",
 		"description": "In a flooded post-apocalyptic world, collect salvage and construct a floating colony; has both cooperative and competitive modes",
 		"notes": "",
-		"wip": true,
+		"wip": false,
 		"expansions": []
 	},
 	{
