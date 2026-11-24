@@ -39,7 +39,7 @@ categoryClasses = {
 	"Cooperative": "cooperative",
 	"Competitive/Cooperative": "comp_coop",
 	"Team-Competitive": "team_comp"
-}
+},
 upArrow = "&nbsp;<span class=\"sort_arrow\">&#x25B2;</span>",
 downArrow = "&nbsp;<span class=\"sort_arrow\">&#x25BC;</span>",
 indentArrow = "<span class=\"indent_arrow\">&rdca;</span>&nbsp;";
