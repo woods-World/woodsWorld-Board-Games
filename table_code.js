@@ -37,7 +37,7 @@ categoryClasses = {
 	"Card Game": "cardgame",
 	"Competitive": "competitive",
 	"Cooperative": "cooperative",
-	"Competitive/Cooperative": "comp_coop",
+	"Competitive & Cooperative": "comp_coop",
 	"Team-Competitive": "team_comp"
 },
 upArrow = "&nbsp;<span class=\"sort_arrow\">&#x25B2;</span>",
@@ -579,8 +579,10 @@ var generateTables = function() {
 	setURLTargets();
 };
 
-var generateOwnedRow = function(currGame, rowNum, gameIndex, expansionIndex) {
+var generateOwnedRow = function(currGame, rowNum, gameIndex, expansionIndex, parentGamePasses) {
 	var gameName = (currGame.name != "" ? encodeEntities(currGame.name) : "Expansion"),
+	parentGame = (expansionIndex > -1 ? boardGames[gameIndex] : null),
+	parentGameName = (!parentGamePasses ? (parentGame.url != "" ? "<a href=\""+parentGame.url+"\">"+parentGame.name+"</a>" : parentGame.name) + "<br>" : ""),
 	gameLink = (currGame.url != "" ? "<a href=\""+currGame.url+"\">"+gameName+"</a>" : (expansionIndex > -1 ? "<a href=\""+boardGames[gameIndex].url+"/expansions\">"+gameName+"</a>" : gameName)),
 	gameVersion = (currGame.wip ? wipMessage : "") + encodeEntities(currGame.version),
 	gameCategory = formatCategory(currGame.category),
@@ -604,12 +606,12 @@ var generateOwnedRow = function(currGame, rowNum, gameIndex, expansionIndex) {
 	
 	if (isMobile) {
 		// mobile row
-		var rowTable = "<table class=\"mobile_entry\"><tr><td class=\"mobile\" colspan=\"3\""+(expansionIndex > -1 ? " class=\"indented\">" + indentArrow : ">")+mobileLabels["name"]+gameLink+"</td><td class=\"mobile\" rowspan=\"2\">"+mobileLabels["category"]+gameCategory+"</td></tr><tr><td class=\"mobile\" colspan=\"3\">"+mobileLabels["version"]+gameVersion+"</td></tr><tr><td class=\"mobile\">"+mobileLabels["gameplayType"]+gameType+"</td><td class=\"mobile\" colspan=\"2\">"+mobileLabels["tags"]+tagSpan+"</td><td class=\"mobile centered\">"+mobileLabels["complexity"]+currGame.complexity.toFixed(2)+"</td></tr><tr><td class=\"mobile mobile_labels\" colspan=\"2\">Players</td><td class=\"mobile mobile_labels\" colspan=\"2\">Time</td></tr><tr><td class=\"mobile centered\">"+mobileLabels["minPlayers"]+currGame.minPlayers+minNote+"</td><td class=\"mobile centered\">"+mobileLabels["maxPlayers"]+currGame.maxPlayers+maxNote+"</td><td class=\"mobile centered\">"+mobileLabels["minTime"]+currGame.minTime+"</td><td class=\"mobile centered\">"+mobileLabels["maxTime"]+currGame.maxTime+"</td></tr><tr><td colspan=\"2\" class=\"mobile centered\">"+mobileLabels["lastPlayed"]+encodeEntities(currGame.lastPlayed)+"</td><td colspan=\"2\" class=\"mobile centered\">"+mobileLabels["storageLocation"]+currGame.storageLocation+"</td></tr><tr><td class=\"mobile\" colspan=\"4\">"+mobileLabels["description"]+descCell+"</td></tr><tr><td class=\"mobile\" colspan=\"4\">"+mobileLabels["notes"]+encodeEntities(currGame.notes)+"</td></tr></table>";
+		var rowTable = "<table class=\"mobile_entry\"><tr><td class=\"mobile\" colspan=\"3\">"+(expansionIndex > -1 ? parentGameName + indentArrow : "")+mobileLabels["name"]+gameLink+"</td><td class=\"mobile\" rowspan=\"2\">"+mobileLabels["category"]+gameCategory+"</td></tr><tr><td class=\"mobile\" colspan=\"3\">"+mobileLabels["version"]+gameVersion+"</td></tr><tr><td class=\"mobile\">"+mobileLabels["gameplayType"]+gameType+"</td><td class=\"mobile\" colspan=\"2\">"+mobileLabels["tags"]+tagSpan+"</td><td class=\"mobile centered\">"+mobileLabels["complexity"]+currGame.complexity.toFixed(2)+"</td></tr><tr><td class=\"mobile mobile_labels\" colspan=\"2\">Players</td><td class=\"mobile mobile_labels\" colspan=\"2\">Time</td></tr><tr><td class=\"mobile centered\">"+mobileLabels["minPlayers"]+currGame.minPlayers+minNote+"</td><td class=\"mobile centered\">"+mobileLabels["maxPlayers"]+currGame.maxPlayers+maxNote+"</td><td class=\"mobile centered\">"+mobileLabels["minTime"]+currGame.minTime+"</td><td class=\"mobile centered\">"+mobileLabels["maxTime"]+currGame.maxTime+"</td></tr><tr><td colspan=\"2\" class=\"mobile centered\">"+mobileLabels["lastPlayed"]+encodeEntities(currGame.lastPlayed)+"</td><td colspan=\"2\" class=\"mobile centered\">"+mobileLabels["storageLocation"]+currGame.storageLocation+"</td></tr><tr><td class=\"mobile\" colspan=\"4\">"+mobileLabels["description"]+descCell+"</td></tr><tr><td class=\"mobile\" colspan=\"4\">"+mobileLabels["notes"]+encodeEntities(currGame.notes)+"</td></tr></table>";
 		
 		newRow = "<tr id=\"row"+rowNum+"\""+(rowClasses.length > 0 ? " class=\""+rowClasses.join(" ")+"\"" : "")+"><td>"+rowNum+"</td><td>"+rowTable+"</td></tr>";
 	} else {
 		// desktop row
-		newRow = "<tr id=\"row"+rowNum+"\""+(rowClasses.length > 0 ? " class=\""+rowClasses.join(" ")+"\"" : "")+"><td>"+rowNum+"</td><td"+(expansionIndex > -1 ? " class=\"indented\">" + indentArrow : ">")+gameLink+"</td><td>"+gameVersion+"</td><td>"+gameCategory+"</td><td>"+gameType+"</td>"+tagCell+"<td class=\"centered\">"+currGame.minPlayers+minNote+"</td><td class=\"centered\">"+currGame.maxPlayers+maxNote+"</td><td class=\"centered\">"+currGame.minTime+"</td><td class=\"centered\">"+currGame.maxTime+"</td><td class=\"centered\">"+currGame.complexity.toFixed(2)+"</td><td class=\"centered\">"+encodeEntities(currGame.lastPlayed)+"</td><td class=\"centered\">"+currGame.storageLocation+"</td><td>"+descCell+"</td><td>"+encodeEntities(currGame.notes)+"</td></tr>";
+		newRow = "<tr id=\"row"+rowNum+"\""+(rowClasses.length > 0 ? " class=\""+rowClasses.join(" ")+"\"" : "")+"><td>"+rowNum+"</td><td>"+(expansionIndex > -1 ? parentGameName : "")+"<div"+(expansionIndex > -1 ? " class=\"indented\">" + indentArrow : ">")+gameLink+"</div></td><td>"+gameVersion+"</td><td>"+gameCategory+"</td><td>"+gameType+"</td>"+tagCell+"<td class=\"centered\">"+currGame.minPlayers+minNote+"</td><td class=\"centered\">"+currGame.maxPlayers+maxNote+"</td><td class=\"centered\">"+currGame.minTime+"</td><td class=\"centered\">"+currGame.maxTime+"</td><td class=\"centered\">"+currGame.complexity.toFixed(2)+"</td><td class=\"centered\">"+encodeEntities(currGame.lastPlayed)+"</td><td class=\"centered\">"+currGame.storageLocation+"</td><td>"+descCell+"</td><td>"+encodeEntities(currGame.notes)+"</td></tr>";
 	}
 	
 	return newRow;
@@ -675,8 +677,9 @@ var generateOwnedTable = function() {
 		var currGame = boardGames[g];
 		
 		if (!currGame.wip || showWIP) {
-			if (gamePassesFilter(currGame, filterObj)) {
-				var newRow = generateOwnedRow(currGame, gameCount, g, -1);
+			var parentGamePasses = gamePassesFilter(currGame, filterObj);
+			if (parentGamePasses) {
+				var newRow = generateOwnedRow(currGame, gameCount, g, -1, parentGamePasses);
 				
 				tableRows.push(newRow);
 				gameCount++;
@@ -687,7 +690,7 @@ var generateOwnedTable = function() {
 					var currExpansion = currGame.expansions[e];
 					
 					if (gamePassesFilter(currExpansion, filterObj) && (!currExpansion.wip || showWIP)) {
-						var newRow = generateOwnedRow(currExpansion, gameCount, g, e);
+						var newRow = generateOwnedRow(currExpansion, gameCount, g, e, parentGamePasses);
 				
 						tableRows.push(newRow);
 						gameCount++;

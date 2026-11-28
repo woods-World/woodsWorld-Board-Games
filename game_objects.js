@@ -6,7 +6,7 @@ commonLabels = {
 	"cardgame": "Card Game",
 	"competitive": "Competitive",
 	"cooperative": "Cooperative",
-	"comp_coop": "Competitive/Cooperative",
+	"comp_coop": "Competitive & Cooperative",
 	"team_comp": "Team-Competitive",
 	"car": "Car",
 	"home": "Home"
@@ -339,7 +339,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/425745/blasphemous-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "based on a video game", "board", "crowdfunding game", "dice", themeStr + "post-apocalypse"],
+		"tags": [needsTagsStr, "based on other media", "board", "crowdfunding game", "dice", themeStr + "post-apocalypse"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -454,7 +454,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/380135/dead-cells-the-rogue-lite-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": ["based on a video game", "board", "cards", "crowdfunding game", "dice", "roguelike"],
+		"tags": ["based on other media", "board", "cards", "crowdfunding game", "dice", "roguelike"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -477,7 +477,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/369103/dead-by-daylight-the-board-game-collectors-edition",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": ["asymmetric gameplay/victory", "based on a video game", "board", "crowdfunding game", "dice", "player elimination", themeStr + "supernatural horror"],
+		"tags": ["asymmetric gameplay/victory", "based on other media", "board", "crowdfunding game", "dice", "player elimination", themeStr + "supernatural horror"],
 		"minPlayers": 3,
 		"maxPlayers": 5,
 		"numPlayersNote": [
@@ -546,7 +546,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/405279/diablo-unbound",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "crowdfunding game", "crowdfunding not started yet", "based on a video game", "board"],
+		"tags": [needsTagsStr, "crowdfunding game", "crowdfunding not started yet", "based on other media", "board"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -569,7 +569,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/462623/die-in-the-dungeon-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "based on a video game", "board", "crowdfunding game", "dice", "roguelike"],
+		"tags": [needsTagsStr, "based on other media", "board", "crowdfunding game", "dice", "roguelike"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1004,7 +1004,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/471020/plants-vs-zombies-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "area defense", "based on a video game", "board", "cards", "crowdfunding game"],
+		"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1026,7 +1026,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/481827/plants-vs-zombies-the-board-game-night-edition",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "based on a video game", "board", "cards", "crowdfunding game"],
+				"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -1048,7 +1048,7 @@ boardGames = [
 				"url": "",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "based on a video game", "board", "cards", "crowdfunding game"],
+				"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -1070,7 +1070,7 @@ boardGames = [
 				"url": "",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "based on a video game", "board", "cards", "crowdfunding game"],
+				"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -1347,7 +1347,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/478662/satisfactory-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "based on a video game", "board", "cards", "crowdfunding game", themeStr + "digging for resources", themeStr + "space"],
+		"tags": [needsTagsStr, "based on other media", "board", "cards", "crowdfunding game", themeStr + "digging for resources", themeStr + "space"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1485,7 +1485,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/391286/terraria-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": ["based on a video game", "board", "cards", "crowdfunding game", "dice", themeStr + "digging for resources"],
+		"tags": ["based on other media", "board", "cards", "crowdfunding game", "dice", themeStr + "digging for resources"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1572,6 +1572,75 @@ boardGames = [
 		"expansions": []
 	},
 	{
+		"name": "The Thing: The Boardgame",
+		"version": "",
+		"url": "https://boardgamegeek.com/boardgame/295293/the-thing-the-boardgame",
+		"category": commonLabels["boardgame"],
+		"gameplayType": commonLabels["team_comp"],
+		"tags": [needsTagsStr, "based on other media", "board", "cards", "crowdfunding game", "hidden information", "player elimination", "traitor(s)"],
+		"minPlayers": 1,
+		"maxPlayers": 8,
+		"numPlayersNote": [
+			"",
+			""
+		],
+		"minTime": 60,
+		"maxTime": 90,
+		"complexity": 2.96,
+		"lastPlayed": noDataStr,
+		"storageLocation": noDataStr,
+		"description": "Players try to survive and find infected crew members while escaping an arctic base, while the infected try to assimilate everyone",
+		"notes": "Based on the classic movie",
+		"wip": true,
+		"expansions": [
+			{
+				"name": "The Thing: Norwegian Outpost",
+				"version": "Expansion",
+				"url": "https://boardgamegeek.com/boardgame/321016/the-thing-norwegian-outpost",
+				"category": commonLabels["boardgame"],
+				"gameplayType": commonLabels["team_comp"],
+				"tags": [needsTagsStr, "based on other media", "board", "cards", "crowdfunding game", "hidden information", "player elimination", "traitor(s)"],
+				"minPlayers": 4,
+				"maxPlayers": 8,
+				"numPlayersNote": [
+					"",
+					""
+				],
+				"minTime": 60,
+				"maxTime": 90,
+				"complexity": 3.00,
+				"lastPlayed": noDataStr,
+				"storageLocation": noDataStr,
+				"description": "Prequel mode about what happened in the Norwegian outpost before the Thing reached the arctic base",
+				"notes": "Based on the classic movie",
+				"wip": true
+			}
+		]
+	},
+	{
+		"name": "The Thing: The Cardgame",
+		"version": "",
+		"url": "https://boardgamegeek.com/boardgame/478826/the-thing-the-cardgame",
+		"category": commonLabels["cardgame"],
+		"gameplayType": commonLabels["team_comp"],
+		"tags": [needsTagsStr, "based on other media", "cards", "crowdfunding game", "hidden information", "player elimination", "traitor(s)"],
+		"minPlayers": 4,
+		"maxPlayers": 10,
+		"numPlayersNote": [
+			"",
+			""
+		],
+		"minTime": 40,
+		"maxTime": 60,
+		"complexity": 0.00,
+		"lastPlayed": noDataStr,
+		"storageLocation": noDataStr,
+		"description": "Players try to survive and find infected crew members while escaping an arctic base, while the infected try to assimilate everyone",
+		"notes": "Based on the classic movie",
+		"wip": true,
+		"expansions": []
+	},
+	{
 		"name": "Ultimate Werewolf",
 		"version": "",
 		"url": "https://boardgamegeek.com/boardgame/152241/ultimate-werewolf",
@@ -1623,7 +1692,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/397788/worms-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["based on a video game", "cards", "dice", "last one standing", "player elimination", "tile placement"],
+		"tags": ["based on other media", "cards", "dice", "last one standing", "player elimination", "tile placement"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
