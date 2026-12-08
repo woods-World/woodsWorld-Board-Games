@@ -41,7 +41,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/395834/aberration",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "dice", themeStr + "supernatural horror", "worker placement"],
+		"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "dice", "exploration", themeStr + "medieval fantasy", themeStr + "supernatural horror", themeStr + "survival", "upgrading", "variable player powers", "worker placement"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -63,7 +63,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/476472/aberration-arcanists-and-abominations",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "dice", themeStr + "supernatural horror", "worker placement"],
+				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "dice", "exploration", themeStr + "medieval fantasy", themeStr + "supernatural horror", themeStr + "survival", "upgrading", "variable player powers", "worker placement"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -85,7 +85,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/476392/aberration-oblivions-embrace",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "dice", "narrative", "roguelike", themeStr + "supernatural horror", "worker placement"],
+				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "dice", "exploration", themeStr + "medieval fantasy", "narrative", "roguelike", themeStr + "supernatural horror", themeStr + "survival", "upgrading", "variable player powers", "worker placement"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -132,7 +132,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/382158/almighty",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "competing deities"],
+		"tags": [needsTagsStr, "area control", "board", "crowdfunding game", themeStr + "competing deities", "resource management", "variable player powers"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -154,7 +154,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/472358/almighty-maniacs-and-monsters",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "competing deities"],
+				"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "competing deities", "resource management", "variable player powers"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -178,7 +178,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/185343/anachrony",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["board", "dice", themeStr + "post-apocalypse", themeStr + "time travel", "worker placement"],
+		"tags": ["area control", "board", "dice", "engine building", themeStr + "post-apocalypse", "resource management", themeStr + "time travel", "variable player powers", "worker placement"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -201,7 +201,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/15987/arkham-horror",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": ["board", "cards", "dice", themeStr + "supernatural horror"],
+		"tags": ["board", "cards", "dice", "resource management", themeStr + "supernatural horror", themeStr + "survival", "upgrading", "variable player powers"],
 		"minPlayers": 1,
 		"maxPlayers": 8,
 		"numPlayersNote": [
@@ -224,7 +224,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/480156/arkham-horror-remastered",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", themeStr + "supernatural horror"],
+		"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", "resource management", themeStr + "supernatural horror", themeStr + "survival", "upgrading", "variable player powers"],
 		"minPlayers": 1,
 		"maxPlayers": 8,
 		"numPlayersNote": [
@@ -247,7 +247,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/258295/ascendancy",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "board", "cards", "crowdfunding game", themeStr + "competing for the crown"],
+		"tags": [needsTagsStr, "board", "cards", "crowdfunding game", themeStr + "competing for the crown", themeStr + "dungeon crawling", "exploration", themeStr + "medieval fantasy", "resource management", "variable player powers"],
 		"minPlayers": 2,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -270,7 +270,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/10547/betrayal-at-house-on-the-hill",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": ["asymmetric gameplay/victory", "cards", "dice", "hidden information", "player elimination", themeStr + "supernatural horror", "tile placement", "traitor(s)"],
+		"tags": ["asymmetric gameplay/victory", "cards", "dice", "exploration", "hidden information", "map building", "player elimination", "resource management", themeStr + "supernatural horror", themeStr + "survival", "tile placement", "traitor(s)", "upgrading"],
 		"minPlayers": 3,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -292,7 +292,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/198452/betrayal-at-house-on-the-hill-widows-walk",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["team_comp"],
-				"tags": ["asymmetric gameplay/victory", "cards", "dice", "hidden information", "player elimination", themeStr + "supernatural horror", "tile placement", "traitor(s)"],
+				"tags": ["asymmetric gameplay/victory", "cards", "dice", "exploration", "hidden information", "map building", "player elimination", "resource management", themeStr + "supernatural horror", themeStr + "survival", "tile placement", "traitor(s)", "upgrading"],
 				"minPlayers": 3,
 				"maxPlayers": 6,
 				"numPlayersNote": [
@@ -316,7 +316,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/358504/betrayal-at-house-on-the-hill-3rd-edition",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": ["asymmetric gameplay/victory", "cards", "dice", "hidden information", "player elimination", themeStr + "supernatural horror", "tile placement", "traitor(s)"],
+		"tags": ["asymmetric gameplay/victory", "cards", "dice", "exploration", "hidden information", "map building", "player elimination", "resource management", themeStr + "supernatural horror", themeStr + "survival", "tile placement", "traitor(s)", "upgrading"],
 		"minPlayers": 3,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -339,7 +339,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/425745/blasphemous-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "based on other media", "board", "crowdfunding game", "dice", themeStr + "post-apocalypse"],
+		"tags": [needsTagsStr, "based on other media", "board", "crowdfunding game", "dice", themeStr + "medieval fantasy", themeStr + "post-apocalypse", "resource management", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -362,7 +362,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/413246/bomb-busters",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": ["board", "cards", "hidden information"],
+		"tags": ["board", "cards", "hidden information", "limited communication", "resource management", themeStr + "survival"],
 		"minPlayers": 2,
 		"maxPlayers": 5,
 		"numPlayersNote": [
@@ -385,7 +385,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/822/carcassonne",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [themeStr + "city building", "tile placement", "worker placement"],
+		"tags": ["area control", themeStr + "city building", "map building", themeStr + "medieval fantasy", "tile placement", "worker placement"],
 		"minPlayers": 2,
 		"maxPlayers": 5,
 		"numPlayersNote": [
@@ -408,7 +408,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/131357/coup",
 		"category": commonLabels["cardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["cards", "hidden information", "last one standing", "player elimination"],
+		"tags": ["bluffing", "cards", "hidden information", "last one standing", "player elimination", themeStr + "survival"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -431,7 +431,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/370837/curses-and-covens",
 		"category": commonLabels["cardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": ["asymmetric gameplay/victory", needsTagsStr, "cards", "hidden information", "traitor(s)"],
+		"tags": [needsTagsStr, "asymmetric gameplay/victory", "bluffing", "cards", "hidden information", themeStr + "medieval fantasy", themeStr + "survival", "traitor(s)"],
 		"minPlayers": 4,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -454,7 +454,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/380135/dead-cells-the-rogue-lite-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": ["based on other media", "board", "cards", "crowdfunding game", "dice", "roguelike"],
+		"tags": ["based on other media", "board", "cards", "crowdfunding game", "dice", themeStr + "dungeon crawling", "exploration", themeStr + "medieval fantasy", "roguelike", themeStr + "survival", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -477,7 +477,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/369103/dead-by-daylight-the-board-game-collectors-edition",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": ["asymmetric gameplay/victory", "based on other media", "board", "crowdfunding game", "dice", "player elimination", themeStr + "supernatural horror"],
+		"tags": ["asymmetric gameplay/victory", "based on other media", "board", "crowdfunding game", "dice", "player elimination", "resource management", themeStr + "supernatural horror", themeStr + "survival", "variable player powers"],
 		"minPlayers": 3,
 		"maxPlayers": 5,
 		"numPlayersNote": [
@@ -500,7 +500,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/400796/devils-dice",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["board", "dice", "hidden information", themeStr + "demons"],
+		"tags": ["bluffing", "board", "dice", "hidden information", themeStr + "demons"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -522,7 +522,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/452198/devils-dice-advanced-summoning",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": ["board", "dice", "hidden information", themeStr + "demons"],
+				"tags": ["bluffing", "board", "dice", "hidden information", themeStr + "demons"],
 				"minPlayers": 2,
 				"maxPlayers": 6,
 				"numPlayersNote": [
@@ -546,7 +546,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/405279/diablo-unbound",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "crowdfunding game", "crowdfunding not started yet", "based on other media", "board"],
+		"tags": [needsTagsStr, "based on other media", "board", "crowdfunding game", "crowdfunding not started yet", themeStr + "dungeon crawling", "exploration", themeStr + "medieval fantasy", "resource management", themeStr + "survival", "upgrading", "variable player powers"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -569,7 +569,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/462623/die-in-the-dungeon-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "based on other media", "board", "crowdfunding game", "dice", "roguelike"],
+		"tags": [needsTagsStr, "based on other media", "board", "crowdfunding game", "dice", themeStr + "dungeon crawling", "exploration", themeStr + "medieval fantasy", "resource management", "roguelike", themeStr + "survival", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -592,7 +592,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/465669/drillers",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["board", "cards", themeStr + "digging for resources"],
+		"tags": ["board", "cards", themeStr + "digging for resources", "engine building", "exploration", themeStr + "industrial" "resource management", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -615,7 +615,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/271601/feed-the-kraken",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": ["board", "cards", "hidden information", "player elimination", "traitor(s)", themeStr + "pirates"],
+		"tags": ["bluffing", "board", "cards", "hidden information", "limited communication", "player elimination", "traitor(s)", themeStr + "pirates"],
 		"minPlayers": 5,
 		"maxPlayers": 11,
 		"numPlayersNote": [
@@ -638,7 +638,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/226605/fire-tower",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["board", "cards", "dice", "last one standing", "player elimination"],
+		"tags": ["board", "cards", "dice", themeStr + "ecology/nature", "last one standing", "player elimination", themeStr + "survival"],
 		"minPlayers": 2,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -660,7 +660,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/311033/fire-tower-rising-flames",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": ["board", "cards", "dice", "last one standing", "player elimination"],
+				"tags": ["board", "cards", "dice", themeStr + "ecology/nature", "last one standing", "player elimination", themeStr + "survival"],
 				"minPlayers": 1,
 				"maxPlayers": 5,
 				"numPlayersNote": [
@@ -684,7 +684,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/378810/firesiege-a-feralis-story",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "hidden information"],
+		"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "hidden information", "limited communication", themeStr + "medieval fantasy", "resource management", themeStr + "survival", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -706,7 +706,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/406508/firesiege-ballad-of-fire",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "hidden information"],
+				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "hidden information", "limited communication", "resource management", themeStr + "survival", "upgrading"],
 				"minPlayers": 1,
 				"maxPlayers": 5,
 				"numPlayersNote": [
@@ -728,7 +728,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/476580/firesiege-bastions-of-hope",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "hidden information"],
+				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "hidden information", "limited communication", "resource management", themeStr + "survival", "upgrading"],
 				"minPlayers": 1,
 				"maxPlayers": 5,
 				"numPlayersNote": [
@@ -750,7 +750,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/476398/firesiege-creeping-horrors",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "hidden information"],
+				"tags": [needsTagsStr, "area defense", "board", "cards", "crowdfunding game", "hidden information", "limited communication", "resource management", themeStr + "survival", "upgrading"],
 				"minPlayers": 1,
 				"maxPlayers": 5,
 				"numPlayersNote": [
@@ -797,7 +797,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/444234/for-the-gods",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "competing deities"],
+		"tags": [needsTagsStr, "area control", "board", "crowdfunding game", themeStr + "competing deities", "resource management", "variable player powers"],
 		"minPlayers": 2,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -811,7 +811,7 @@ boardGames = [
 		"storageLocation": noDataStr,
 		"description": "Each player is a different Greek god, competing to establish and control temples to dominate different areas",
 		"notes": "",
-		"wip": true,
+		"wip": false,
 		"expansions": []
 	},
 	{
@@ -820,7 +820,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/329017/fortune-and-famine",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "board", "cards"],
+		"tags": [needsTagsStr, "board", "cards", "engine building", themeStr + "medieval fantasy", "resource management", "upgrading", "variable player powers"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -842,7 +842,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgame/412440/fortune-and-famine-expansion",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": [needsTagsStr, "board", "cards"],
+				"tags": [needsTagsStr, "board", "cards", "engine building", themeStr + "medieval fantasy", "resource management", "upgrading", "variable player powers"],
 				"minPlayers": 2,
 				"maxPlayers": 6,
 				"numPlayersNote": [
@@ -866,7 +866,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/469328/fury-of-dracula-fifth-edition",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": [needsTagsStr, "asymmetric gameplay/victory", "board", "cards", "hidden information", themeStr + "supernatural horror"],
+		"tags": [needsTagsStr, "asymmetric gameplay/victory", "board", "cards", "exploration", "hidden information", themeStr + "supernatural horror", "variable player powers"],
 		"minPlayers": 2,
 		"maxPlayers": 5,
 		"numPlayersNote": [
@@ -889,7 +889,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/447587/guildlands",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["asymmetric gameplay/victory", themeStr + "city building", "tile placement", "worker placement"],
+		"tags": ["asymmetric gameplay/victory", themeStr + "city building", "map building", themeStr + "medieval fantasy", "tile placement", "variable player powers", "worker placement"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -912,7 +912,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/446453/kalypso",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["comp_coop"],
-		"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "city building", themeStr + "post-apocalypse", "tile placement"],
+		"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "city building", "engine building", "map building", themeStr + "post-apocalypse", "resource management", themeStr + "survival", "tile placement"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -935,7 +935,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/356873/lunar-rush",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["board", "cards", "no randomness", themeStr + "digging for resources", themeStr + "space", "worker placement"],
+		"tags": ["board", "cards", themeStr + "digging for resources", "engine building", themeStr + "industrial", "no randomness", "resource management", themeStr + "space", "upgrading", "worker placement"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -958,7 +958,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/257633/nexus-infernum",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["board", "dice", themeStr + "demons", "worker placement"],
+		"tags": [needsTagsStr, "board", themeStr + "demons", "dice", "worker placement"],
 		"minPlayers": 2,
 		"maxPlayers": 5,
 		"numPlayersNote": [
@@ -981,7 +981,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/713/nuclear-war",
 		"category": commonLabels["cardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["cards", "last one standing", "player elimination", themeStr + "war"],
+		"tags": ["cards", "last one standing", "player elimination", "upgrading", themeStr + "survival", themeStr + "war"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -1004,7 +1004,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/471020/plants-vs-zombies-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game"],
+		"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game", "resource management", themeStr + "survival"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1026,7 +1026,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/481827/plants-vs-zombies-the-board-game-night-edition",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game"],
+				"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game", "resource management", themeStr + "survival"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -1041,52 +1041,7 @@ boardGames = [
 				"description": "Adds content from the game's night mode, including new plants, enemies, and challenges",
 				"notes": "",
 				"wip": true
-			}/*,
-			{
-				"name": "Pool Party Mini Expansion",
-				"version": "Expansion",
-				"url": "",
-				"category": commonLabels["boardgame"],
-				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game"],
-				"minPlayers": 1,
-				"maxPlayers": 4,
-				"numPlayersNote": [
-					"",
-					""
-				],
-				"minTime": 30,
-				"maxTime": 60,
-				"complexity": 0.00,
-				"lastPlayed": noDataStr,
-				"storageLocation": noDataStr,
-				"description": "Adds aquatic content",
-				"notes": "",
-				"wip": true
-			},
-			{
-				"name": "Pirate Seas Mini Expansion",
-				"version": "Expansion",
-				"url": "",
-				"category": commonLabels["boardgame"],
-				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "based on other media", "board", "cards", "crowdfunding game"],
-				"minPlayers": 1,
-				"maxPlayers": 4,
-				"numPlayersNote": [
-					"",
-					""
-				],
-				"minTime": 30,
-				"maxTime": 60,
-				"complexity": 0.00,
-				"lastPlayed": noDataStr,
-				"storageLocation": noDataStr,
-				"description": "Adds nautical content",
-				"notes": "",
-				"wip": true
 			}
-			*/
 		]
 	},
 	{
@@ -1095,7 +1050,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/417197/rebirth",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "board", themeStr + "post-apocalypse", "tile placement"],
+		"tags": [needsTagsStr, "area control", "board", themeStr + "post-apocalypse", "resource management", themeStr + "survival", "tile placement"],
 		"minPlayers": 2,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1118,7 +1073,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/420575/red-tides-a-tale-of-new-caribbea",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "pirates"],
+		"tags": [needsTagsStr, "board", "crowdfunding game", "exploration", themeStr + "pirates", "resource management", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1141,7 +1096,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/377045/restart-your-future",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", themeStr + "dystopia", themeStr + "time travel"],
+		"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", themeStr + "dystopia", "resource management", themeStr + "time travel"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1163,7 +1118,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/469940/restart-duality-mini-expansion",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", themeStr + "dystopia", themeStr + "time travel"],
+				"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", themeStr + "dystopia", "resource management", themeStr + "time travel"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -1185,7 +1140,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/469939/restart-gadgets-expansion",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", themeStr + "dystopia", themeStr + "time travel"],
+				"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", themeStr + "dystopia", "resource management", themeStr + "time travel"],
 				"minPlayers": 1,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -1201,31 +1156,6 @@ boardGames = [
 				"notes": "",
 				"wip": true
 			}
-			/*
-			,
-			{
-				"name": "Sand and Cables",
-				"version": "Expansion",
-				"url": "https://boardgamegeek.com/boardgameexpansion/428695/restart-sand-and-cables",
-				"category": commonLabels["boardgame"],
-				"gameplayType": commonLabels["competitive"],
-				"tags": [needsTagsStr, "board", "cards", "crowdfunding game", "dice", themeStr + "dystopia", themeStr + "time travel"],
-				"minPlayers": 1,
-				"maxPlayers": 4,
-				"numPlayersNote": [
-					"",
-					""
-				],
-				"minTime": 60,
-				"maxTime": 120,
-				"complexity": 0.00,
-				"lastPlayed": noDataStr,
-				"storageLocation": noDataStr,
-				"description": "Two extra dystopian scenarios",
-				"notes": "",
-				"wip": true
-			}
-			*/
 		]
 	},
 	{
@@ -1234,7 +1164,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/181/risk",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["board", "cards", "dice", "last one standing", "player elimination", themeStr + "war"],
+		"tags": ["area control", "board", "cards", "dice", "last one standing", "player elimination", themeStr + "survival", themeStr + "war"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -1257,7 +1187,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/237182/root",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["asymmetric gameplay/victory", "board", "cards", "dice", "worker placement"],
+		"tags": ["area control", "asymmetric gameplay/victory", "board", "cards", "dice", themeStr + "ecology/nature", themeStr + "medieval fantasy", "resource management", "upgrading", "variable player powers", "worker placement"],
 		"minPlayers": 2,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1279,7 +1209,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgame/428335/root-the-homeland-expansion",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": ["asymmetric gameplay/victory", "board", "cards", "crowdfunding game", "dice", "worker placement"],
+				"tags": ["area control", "asymmetric gameplay/victory", "board", "cards", "crowdfunding game", "dice", themeStr + "ecology/nature", themeStr + "medieval fantasy", "resource management", "upgrading", "variable player powers", "worker placement"],
 				"minPlayers": 2,
 				"maxPlayers": 6,
 				"numPlayersNote": [
@@ -1301,7 +1231,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/431220/root-homeland-hirelings-pack",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": ["asymmetric gameplay/victory", "board", "cards", "crowdfunding game", "dice", "worker placement"],
+				"tags": ["area control", "asymmetric gameplay/victory", "board", "cards", "crowdfunding game", "dice", themeStr + "ecology/nature", themeStr + "medieval fantasy", "resource management", "upgrading", "variable player powers", "worker placement"],
 				"minPlayers": 2,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -1323,7 +1253,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgameexpansion/431218/root-the-squires-and-disciples-deck",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["competitive"],
-				"tags": ["asymmetric gameplay/victory", "board", "cards", "crowdfunding game", "dice", "worker placement"],
+				"tags": ["area control", "asymmetric gameplay/victory", "board", "cards", "crowdfunding game", "dice", themeStr + "ecology/nature", themeStr + "medieval fantasy", "resource management", "upgrading", "variable player powers", "worker placement"],
 				"minPlayers": 2,
 				"maxPlayers": 4,
 				"numPlayersNote": [
@@ -1347,7 +1277,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/478662/satisfactory-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "based on other media", "board", "cards", "crowdfunding game", themeStr + "digging for resources", themeStr + "space"],
+		"tags": [needsTagsStr, "area control", "based on other media", "board", "cards", "crowdfunding game", themeStr + "digging for resources", "engine building", "exploration", themeStr + "industrial", "resource management", "upgrading", themeStr + "space"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1370,7 +1300,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/188834/secret-hitler",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": ["board", "cards", "hidden information", "player elimination", "traitor(s)"],
+		"tags": ["bluffing", "board", "cards", "hidden information", "limited communication", "player elimination", "traitor(s)"],
 		"minPlayers": 5,
 		"maxPlayers": 10,
 		"numPlayersNote": [
@@ -1393,7 +1323,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/162886/spirit-island",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, "area defense", "board", "cards"],
+		"tags": [needsTagsStr, "area control", "area defense", "board", "cards", themeStr + "ecology/nature", "engine building", "resource management", themeStr + "survival", "upgrading", "variable player powers"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1415,7 +1345,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgame/262722/spirit-island-jagged-earth",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["cooperative"],
-				"tags": [needsTagsStr, "area defense", "board", "cards"],
+				"tags": [needsTagsStr, "area control", "area defense", "board", "cards", themeStr + "ecology/nature", "engine building", "resource management", themeStr + "survival", "upgrading", "variable player powers"],
 				"minPlayers": 1,
 				"maxPlayers": 6,
 				"numPlayersNote": [
@@ -1462,7 +1392,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/401636/tacta",
 		"category": commonLabels["cardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "cards"],
+		"tags": [needsTagsStr, "cards", "spatial puzzle"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
@@ -1485,7 +1415,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/391286/terraria-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": ["based on other media", "board", "cards", "crowdfunding game", "dice", themeStr + "digging for resources"],
+		"tags": ["based on other media", "board", "cards", "crowdfunding game", "dice", themeStr + "digging for resources", themeStr + "dungeon crawling", themeStr + "ecology/nature", "exploration", "resource management", themeStr + "survival", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1508,7 +1438,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/402278/the-flames-of-fafnir",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["comp_coop"],
-		"tags": [needsTagsStr, "area defense", "board", "crowdfunding game"],
+		"tags": [needsTagsStr, "area defense", "board", "crowdfunding game", themeStr + "medieval fantasy", themeStr + "survival"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1531,7 +1461,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/306709/the-night-cage",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["cooperative"],
-		"tags": [needsTagsStr, themeStr + "supernatural horror", "tile placement"],
+		"tags": [needsTagsStr, "exploration", "map building", "resource management", themeStr + "supernatural horror", themeStr + "survival", "tile placement"],
 		"minPlayers": 1,
 		"maxPlayers": 5,
 		"numPlayersNote": [
@@ -1554,7 +1484,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/357873/the-old-kings-crown",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "board", "cards", "crowdfunding game", themeStr + "competing for the crown"],
+		"tags": [needsTagsStr, "board", "cards", "crowdfunding game", themeStr + "competing for the crown", themeStr + "medieval fantasy", "resource management"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
@@ -1577,7 +1507,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/295293/the-thing-the-boardgame",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": [needsTagsStr, "based on other media", "board", "cards", "crowdfunding game", "hidden information", "player elimination", "traitor(s)"],
+		"tags": [needsTagsStr, "based on other media", "bluffing", "board", "cards", "crowdfunding game", "hidden information", "player elimination", "resource management", themeStr + "survival", "traitor(s)", "variable player powers"],
 		"minPlayers": 1,
 		"maxPlayers": 8,
 		"numPlayersNote": [
@@ -1599,7 +1529,7 @@ boardGames = [
 				"url": "https://boardgamegeek.com/boardgame/321016/the-thing-norwegian-outpost",
 				"category": commonLabels["boardgame"],
 				"gameplayType": commonLabels["team_comp"],
-				"tags": [needsTagsStr, "based on other media", "board", "cards", "crowdfunding game", "hidden information", "player elimination", "traitor(s)"],
+				"tags": [needsTagsStr, "based on other media", "bluffing", "board", "cards", "crowdfunding game", "hidden information", "player elimination", "resource management", themeStr + "survival", "traitor(s)", "variable player powers"],
 				"minPlayers": 4,
 				"maxPlayers": 8,
 				"numPlayersNote": [
@@ -1623,7 +1553,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/478826/the-thing-the-cardgame",
 		"category": commonLabels["cardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": [needsTagsStr, "based on other media", "cards", "crowdfunding game", "hidden information", "player elimination", "traitor(s)"],
+		"tags": [needsTagsStr, "based on other media", "bluffing", "cards", "crowdfunding game", "hidden information", "player elimination", "resource management", themeStr + "survival", "traitor(s)", "variable player powers"],
 		"minPlayers": 4,
 		"maxPlayers": 10,
 		"numPlayersNote": [
@@ -1646,7 +1576,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/152241/ultimate-werewolf",
 		"category": commonLabels["cardgame"],
 		"gameplayType": commonLabels["team_comp"],
-		"tags": ["cards", "hidden information", "player elimination", "traitor(s)"],
+		"tags": ["bluffing", "cards", "hidden information", "player elimination", themeStr + "survival", "traitor(s)", "variable player powers"],
 		"minPlayers": 5,
 		"maxPlayers": 30,
 		"numPlayersNote": [
@@ -1669,7 +1599,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/466688/unearth-10th-anniversary-edition",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "digging for resources"],
+		"tags": [needsTagsStr, "board", "crowdfunding game", themeStr + "digging for resources", themeStr + "dungeon crawling", "exploration", "resource management", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 5,
 		"numPlayersNote": [
@@ -1692,7 +1622,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/397788/worms-the-board-game",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["based on other media", "cards", "dice", "last one standing", "player elimination", "tile placement"],
+		"tags": ["based on other media", "cards", "dice", "last one standing", "player elimination", "resource management", themeStr + "survival", "tile placement", themeStr + "war"],
 		"minPlayers": 2,
 		"maxPlayers": 6,
 		"numPlayersNote": [
