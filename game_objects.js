@@ -592,7 +592,7 @@ boardGames = [
 		"url": "https://boardgamegeek.com/boardgame/465669/drillers",
 		"category": commonLabels["boardgame"],
 		"gameplayType": commonLabels["competitive"],
-		"tags": ["board", "cards", themeStr + "digging for resources", "engine building", "exploration", themeStr + "industrial" "resource management", "upgrading"],
+		"tags": ["board", "cards", themeStr + "digging for resources", "engine building", "exploration", themeStr + "industrial", "resource management", "upgrading"],
 		"minPlayers": 1,
 		"maxPlayers": 4,
 		"numPlayersNote": [
