@@ -894,8 +894,8 @@ var generateFilters = function() {
 	}
 	//console.log(JSON.stringify(filterValues, null, "\t"));
 	
-	playerRange = "<b>Min</b>: <button type=\"button\" class=\"range-toggle\" title=\"Equal to\" data-column=\"minPlayers\" data-state=\"equal\" onclick=\"cycleRange(this)\">&equals;</button>&nbsp;<input type=\"number\" class=\"num_input\" id=\"minPlayers_filter\" placeholder=\""+filterValues.playerBounds.min+"\">&nbsp;<b>Max</b>: <button type=\"button\" class=\"range-toggle\" title=\"Equal to\" data-column=\"maxPlayers\" data-state=\"equal\" onclick=\"cycleRange(this)\">&equals;</button>&nbsp;<input type=\"number\" class=\"num_input\" id=\"maxPlayers_filter\" placeholder=\""+filterValues.playerBounds.max+"\">";
-	timeRange = "<b>Min</b>: <button type=\"button\" class=\"range-toggle\" title=\"Equal to\" data-column=\"minTime\" data-state=\"equal\" onclick=\"cycleRange(this)\">&equals;</button>&nbsp;<input type=\"number\" class=\"num_input\" id=\"minTime_filter\" placeholder=\""+filterValues.timeBounds.min+"\">&nbsp;<b>Max</b>: <button type=\"button\" class=\"range-toggle\" title=\"Equal to\" data-column=\"maxTime\" data-state=\"equal\" onclick=\"cycleRange(this)\">&equals;</button>&nbsp;<input type=\"number\" class=\"num_input\" id=\"maxTime_filter\" placeholder=\""+filterValues.timeBounds.max+"\">";
+	playerRange = "<b>Min</b>: <button type=\"button\" class=\"range-toggle\" title=\"Equal to\" data-column=\"minPlayers\" data-state=\"equal\" onclick=\"cycleRange(this, event)\">&equals;</button>&nbsp;<input type=\"number\" class=\"num_input\" id=\"minPlayers_filter\" placeholder=\""+filterValues.playerBounds.min+"\">&nbsp;<b>Max</b>: <button type=\"button\" class=\"range-toggle\" title=\"Equal to\" data-column=\"maxPlayers\" data-state=\"equal\" onclick=\"cycleRange(this, event)\">&equals;</button>&nbsp;<input type=\"number\" class=\"num_input\" id=\"maxPlayers_filter\" placeholder=\""+filterValues.playerBounds.max+"\">";
+	timeRange = "<b>Min</b>: <button type=\"button\" class=\"range-toggle\" title=\"Equal to\" data-column=\"minTime\" data-state=\"equal\" onclick=\"cycleRange(this, event)\">&equals;</button>&nbsp;<input type=\"number\" class=\"num_input\" id=\"minTime_filter\" placeholder=\""+filterValues.timeBounds.min+"\">&nbsp;<b>Max</b>: <button type=\"button\" class=\"range-toggle\" title=\"Equal to\" data-column=\"maxTime\" data-state=\"equal\" onclick=\"cycleRange(this, event)\">&equals;</button>&nbsp;<input type=\"number\" class=\"num_input\" id=\"maxTime_filter\" placeholder=\""+filterValues.timeBounds.max+"\">";
 	complexityRange = "<b>Min</b>: <input type=\"number\" class=\"num_input\" id=\"minComp_filter\" placeholder=\""+filterValues.complexityBounds.min+"\">&nbsp;<b>Max</b>: <input type=\"number\" class=\"num_input\" id=\"maxComp_filter\" placeholder=\""+filterValues.complexityBounds.max+"\">";
 	
 	// version filter: list of all values
@@ -967,13 +967,45 @@ var generateFilters = function() {
 	}
 	
 	filterTable.innerHTML = tableHtml;
+	/*
+	const filterButtons = document.querySelectorAll(".filter-toggle"),
+	rangeButtons = document.querySelectorAll(".range-toggle");
+	
+	filterButtons.forEach((btn) => {
+		btn.addEventListener("click", (event) => {
+			showFloatingText(btn, event);
+		});
+	});
+	rangeButtons.forEach((btn) => {
+		btn.addEventListener("click", (event) => {
+			showFloatingText(btn, event);
+		});
+	});
+	*/
+};
+
+var showFloatingText = function(btn, event) {
+	// 1. Create the text element
+	const txt = document.createElement('span');
+	txt.textContent = btn.title;
+	txt.classList.add('floating-text');
+
+	// 2. Position it at the mouse click coordinates
+	txt.style.left = `${event.clientX}px`;
+	txt.style.top = `${event.clientY}px`;
+
+	// 3. Add to page and remove after animation completes
+	document.body.appendChild(txt);
+	txt.addEventListener("animationend", () => {
+		txt.remove();
+    }, { once: true });
 };
 
 var filterButton = function(column, value) {
-	return "<button type=\"button\" class=\"filter-toggle\" title=\"Don't care\" data-column=\""+column+"\" data-value=\""+value+"\" data-state=\"ignore\" onclick=\"cycleFilter(this)\">"+(value == "" ? "(no value)" : value)+"</button>";
+	return "<button type=\"button\" class=\"filter-toggle\" title=\"Don't care\" data-column=\""+column+"\" data-value=\""+value+"\" data-state=\"ignore\" onclick=\"cycleFilter(this, event)\">"+(value == "" ? "(no value)" : value)+"</button>";
 };
 
-var cycleFilter = function(button) {
+var cycleFilter = function(button, event) {
 	const states = ["ignore", "include", "exclude"],
 	stateTitles = {
 		"ignore": "Don't care",
@@ -986,9 +1018,11 @@ var cycleFilter = function(button) {
 
 	button.dataset.state = next;
 	button.title = stateTitles[next];
+	
+	showFloatingText(button, event);
 };
 
-var cycleRange = function(button) {
+var cycleRange = function(button, event) {
 	const states = ["equal", "less", "greater"],
 	stateLabels = {
 		"equal": "&equals;",
@@ -1007,6 +1041,8 @@ var cycleRange = function(button) {
 	button.dataset.state = next;
 	button.innerHTML = stateLabels[next];
 	button.title = stateTitles[next];
+	
+	showFloatingText(button, event);
 };
 
 var resetFilters = function() {

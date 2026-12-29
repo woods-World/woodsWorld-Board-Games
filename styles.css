@@ -89,6 +89,17 @@ table {
 	/* Exclude */
 	background-color: lightcoral;
 }
+/* Floating text styling and animation */
+.floating-text {
+	position: fixed;
+	z-index: 4;
+	color: darkblue;
+	font-size: 14px;
+	font-weight: bold;
+	pointer-events: none; /* Prevents text from blocking clicks */
+	user-select: none;
+	animation: floatUp 2.0s ease-out forwards;
+}
 .gamerow td:not(.mobile) {
 	border-top: 2px solid black;
 	border-bottom: none;
@@ -235,6 +246,16 @@ table {
 .wip {
 	color: red;
 	font-style: italic;
+}
+@keyframes floatUp {
+	0% {
+		opacity: 1;
+		transform: translate(-50%, -50%) scale(1);
+	}
+	100% {
+		opacity: 0;
+		transform: translate(-50%, -40px) scale(1);
+	}
 }
 /* Targets phones only */
 @media only screen and (max-width: 480px) {
