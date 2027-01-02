@@ -7,7 +7,7 @@ sortColumn = "name",
 sortOneColAttributes = ["name", "version", "category", "gameplayType", "tags", "complexity", "lastPlayed", "storageLocation", "description", "notes"],
 sortTwoColAttributes = ["minPlayers", "maxPlayers", "minTime", "maxTime"],
 sortTag = "",
-allTags = [],
+allTags = {},
 tagsByGame = {},
 sortKeyword = "",
 keywordCounts = {},
@@ -341,25 +341,26 @@ var populateTagModal = function(gameIndex, expansionIndex) {
 	// gameIndex is -1 if the modal is just displaying all tags and the user is picking one to sort on; 0 or above is displaying the tags for the game (or expansion) at that index
 	if (gameIndex == -1) {
 		var tagRows = [];
-		if (allTags.length == 0) {
+		if (allTags == {}) {
 			tagLabel.innerHTML = "No tags to sort on";
 		} else {
 			tagLabel.innerHTML = "Sort on which tag?";
 		}
 		
-		for (var t = 0; t < allTags.length; t++) {
-			var formattedTag = allTags[t].replaceAll("'", "&#39;"),
+		var sortedTags = Object.keys(allTags).sort();
+		for (var t = 0; t < sortedTags.length; t++) {
+			var tag = sortedTags[t],
+			formattedTag = tag.replaceAll("'", "&#39;"),
 			arrow = "";
-			if (sortColumn == "tags" && sortTag == allTags[t]) {
+			if (sortColumn == "tags" && sortTag == tag) {
 				arrow = (sortAscending ? upArrow : downArrow);
 			}
 			
-			var currTag = "<tr><td class=\"highlight_element\" onclick=\"changeSortTag('"+formattedTag+"', "+gameIndex+", "+expansionIndex+")\">" + formattedTag + arrow + "</td></tr>";
+			var currTag = "<tr><td class=\"number_cell\">(" + allTags[tag] + ")</td><td class=\"highlight_element\" onclick=\"changeSortTag('"+formattedTag+"', "+gameIndex+", "+expansionIndex+")\">" + formattedTag + arrow + "</td></tr>";
 			
 			tagRows.push(currTag);
 		}
 		
-		tagRows.sort();
 		tagTable.innerHTML = tagRows.join("");
 	} else {
 		var currGame = {},
@@ -425,9 +426,10 @@ var countTags = function() {
 		for (var t = 0; t < currGame.tags.length; t++) {
 			var currTag = currGame.tags[t];
 			
-			if (allTags.indexOf(currTag) == -1) {
-				allTags.push(currTag);
+			if (!(currTag in allTags)) {
+				allTags[currTag] = 0;
 			}
+			allTags[currTag]++;
 			
 			tagsByGame[currGame.name + currGame.version].push(currTag);
 		}
@@ -439,9 +441,10 @@ var countTags = function() {
 				for (var t = 0; t < currExpansion.tags.length; t++) {
 					var currTag = currExpansion.tags[t];
 					
-					if (allTags.indexOf(currTag) == -1) {
-						allTags.push(currTag);
+					if (!(currTag in allTags)) {
+						allTags[currTag] = 0;
 					}
+					allTags[currTag]++;
 					
 					if (tagsByGame[currGame.name + currGame.version].indexOf(currTag) == -1) {
 						tagsByGame[currGame.name + currGame.version].push(currTag);
@@ -450,8 +453,6 @@ var countTags = function() {
 			}
 		}
 	}
-	
-	allTags.sort();
 };
 
 var countKeywords = function() {
@@ -830,7 +831,7 @@ var generateFilters = function() {
 		lastPlayeds: [],
 		storedIns: []
 	}
-	versionList = ["<button type=\"button\" class=\"filter-toggle\" title=\"Don't care\" data-column=\"version\" data-value=\"WIP\" data-state=\"ignore\" onclick=\"cycleFilter(this)\">WIP</button>"],
+	versionList = ["<button type=\"button\" class=\"filter-toggle\" title=\"Don't care\" data-column=\"version\" data-value=\"WIP\" data-state=\"ignore\" onclick=\"cycleFilter(this, event)\">WIP</button>"],
 	categoryList = [],
 	gameplayList = [],
 	tagList = [],

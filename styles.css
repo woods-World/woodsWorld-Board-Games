@@ -223,6 +223,9 @@ table {
 .no_scroll {
 	overflow: hidden;
 }
+.number_cell {
+	padding-right: 8px;
+}
 .num_input {
 	width: 4em;
 }
